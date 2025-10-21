@@ -30,12 +30,52 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+A **function** is like a machine in a factory — it’s a way we can repeatedly take in variables (or boxes) and output something different!
+
+Machines can do many different things in one build; similarly, we can add different blocks to our function to do different things!
+
+---
 
 Check out this example:
 
 ```js
-// Add your example here
+function greetMe(name) {
+  return 'Hello ' + name
+}
+console.log(greetMe('baka'))
 ```
 
-[Replace with your explanation of the example and explanation of the syntax]
+This is an “outdated” method of creating functions (I still use it).  
+The more commonly used version looks like this:
+
+```js
+const greetMe = (name) => {
+  return 'Hello ' + name
+}
+console.log(greetMe('baka'))
+```
+
+This is called an **arrow function**. Notice the `=>`?  
+That’s one way you can tell if a function is an arrow function or not.
+
+---
+
+Now let’s compare the syntax for both of them.  
+Both functions take in something called a **parameter**  a parameter is like a configuration we set for the function.
+
+On the line where we call the function, we pass in an **argument**.  
+An argument can be an expression; in this example, we pass the string expression `'baka'`.  
+This sets the parameter `name` of our function.
+
+---
+
+But arrow functions actually have a **superpower**!  
+If you’re like me and love single-line functions, arrow functions make this easy we can just get rid of the brackets `{}` and the expression following the arrow gets **implicitly returned**.
+
+```js
+const greetMe = (name) => 'Hello ' + name
+
+console.log(greetMe('baka'))
+```
+
+This is called an **implicit return**.
